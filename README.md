@@ -11,17 +11,21 @@
 
 ### 01. 뚝딱쇼츠 — 블로그 콘텐츠 기반 AI 숏폼 자동 생성 서비스
 
-**AI Service Development | Python · FastAPI · React · OpenAI API · ElevenLabs · whiteboard-animator · FFmpeg · Remotion**
+**Service Planning · AI Service Development | Python · OpenAI API · whiteboard-animator · FFmpeg · Remotion · React**
 
-블로그 URL 하나로 장면별 대본, 화이트보드 일러스트, 드로잉 애니메이션, 한국어 내레이션, 자막을 만들어 30~60초 세로형(1080×1920) 숏폼으로 합성하는 AI 서비스입니다.
+스마트동스쿨 AI 서비스 개발 인턴십 프로젝트로, 블로그·교육 콘텐츠를 30~60초 분량의 화이트보드 일러스트 숏폼 영상으로 자동 변환하는 AI 기반 제작 서비스입니다.
 
-- 파이프라인: 글 읽기 → 대본·장면 구성 → 일러스트 생성 → 내레이션 → 드로잉 애니메이션 → 자막 → 영상 합성
-- 웹 서비스: URL 여러 개 일괄 생성, 단계별 진행 확인, 장면별 자막·문장·그림 설명 수정 후 그 장면만 다시 생성
-- 개인 버전: API 키 없이 Claude Code가 대본과 SVG 일러스트를 만들고, Remotion으로 영상을 합성하는 파이프라인 구현
+- 서비스 기획: 기업 요구사항 분석, 서비스 콘셉트 및 네이밍, 콘텐츠 제작 자동화 방향과 품질 개선 기준 구체화
+- AI 이미지 생성: 프롬프트 엔지니어링을 통한 내레이션·이미지 간 의미 정합성 개선, 참조 이미지 기반 화풍 및 인물 일관성 확보
+- AI 품질 검증: 생성 전·후 이미지 품질 검증 및 문자·숫자·워터마크 감지 시 자동 재생성 로직 구현
+- 영상 생성 최적화: 사물별 컬러 마커 자동 배정, 내레이션 기반 드로잉 순서 개선 및 샘플 기준 드로잉 중간 대기 시간 약 90.6% 단축
+- UI/UX 및 영상 품질: 숏폼 안전 여백, 핵심 수치 시각화, 브랜드 로고 적용, 최종 영상과 웹 미리보기의 레이아웃 개선
+- QA 및 비용 분석: 기업 블로그 원문 10건·대표 이미지 20장·완성 영상 3편 검증, 개선 전후 비교 및 AI 사용 비용 측정
+- 배포: Vercel·Railway 기반 웹 서비스 배포 및 실행 환경 검증
 
 🔗 [서비스 바로가기](https://ttukttak-shorts-five.vercel.app) · 💻 [GitHub](https://github.com/blog-to-shorts/whiteboard-shorts)
 
-> **Key takeaway:** 여러 AI 도구를 하나의 흐름으로 엮어, 글 한 편을 버튼 한 번으로 영상으로 바꾼 경험
+> **Key takeaway:** 기업의 실제 요구에서 출발해, 기획부터 AI 품질 검증·배포까지 하나의 서비스로 완성한 경험
 
 ---
 
