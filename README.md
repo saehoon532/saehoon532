@@ -9,7 +9,25 @@
 
 ## 🚀 Featured Projects
 
-### 01. 뚝딱쇼츠 — 블로그 콘텐츠 기반 AI 숏폼 자동 생성 서비스
+### 01. 구급차 호출 서비스 — 사설구급차 이송 콜 플랫폼
+
+**SK아이젠 지원 | Service Planning · Full-stack Development | JavaScript · Vercel Functions · Upstash Redis · 공공데이터 Open API**
+
+응급구조사로 일하는 경험을 바탕으로, 보호자가 사설구급차 이송을 요청하면 서울·수도권 이송단이 선착순으로 콜을 받아 출동하는 서비스입니다.
+
+- 배차: 보호자 접수 → 이송단 콜 알림 → 가장 먼저 수락한 1곳만 배정
+- 개인정보 보호: 수락 전에는 요약만 보이고, 배정된 이송단에게만 이름·연락처·상세주소 공개
+- 요금 안내: 「응급의료에 관한 법률 시행규칙」 별표 3 기준 법정 이송처치료 자동 계산(야간·주말 할증 포함)
+- 업체 확인: 서울시 민간구급차 현황·행정안전부 응급환자이송업 공공데이터로 차량번호·영업상태 대조
+- 부가 기능: 응급실 실시간 남은 병상 조회, 오래 대기한 콜 알림, 관리자 승인·현황·CSV 내보내기
+
+🔗 [사이트 바로가기](https://ambulance-server.vercel.app) · 💻 [GitHub](https://github.com/saehoon532/ambulance-server)
+
+> **Key takeaway:** 현장에서 일하며 느낀 불편을 보호자·이송단·관리자가 함께 쓰는 서비스로 옮긴 경험
+
+---
+
+### 02. 뚝딱쇼츠 — 블로그 콘텐츠 기반 AI 숏폼 자동 생성 서비스
 
 **Service Planning · AI Service Development | Python · OpenAI API · whiteboard-animator · FFmpeg · Remotion · React**
 
@@ -29,7 +47,7 @@
 
 ---
 
-### 02. 마포 청년인재 DB — 마포청년정책 토론회 '마포청년 데이터베이스화' 제안 사이트
+### 03. 마포 청년인재 DB — 마포청년정책 토론회 '마포청년 데이터베이스화' 제안 사이트
 
 **Policy Proposal · Web Development | HTML · JavaScript · Kakao Map API · Vercel · Remotion**
 
@@ -44,24 +62,6 @@
 🔗 [사이트 바로가기](https://mapo-youth-db.vercel.app)
 
 > **Key takeaway:** 정책 아이디어를 말로만 제안하지 않고, 누구나 눌러 볼 수 있는 화면으로 만든 경험
-
----
-
-### 03. 구급차 호출 서비스 — 사설구급차 이송 콜 플랫폼
-
-**SK아이젠 지원 | Service Planning · Full-stack Development | JavaScript · Vercel Functions · Upstash Redis · 공공데이터 Open API**
-
-응급구조사로 일하는 경험을 바탕으로, 보호자가 사설구급차 이송을 요청하면 서울·수도권 이송단이 선착순으로 콜을 받아 출동하는 서비스입니다.
-
-- 배차: 보호자 접수 → 이송단 콜 알림 → 가장 먼저 수락한 1곳만 배정
-- 개인정보 보호: 수락 전에는 요약만 보이고, 배정된 이송단에게만 이름·연락처·상세주소 공개
-- 요금 안내: 「응급의료에 관한 법률 시행규칙」 별표 3 기준 법정 이송처치료 자동 계산(야간·주말 할증 포함)
-- 업체 확인: 서울시 민간구급차 현황·행정안전부 응급환자이송업 공공데이터로 차량번호·영업상태 대조
-- 부가 기능: 응급실 실시간 남은 병상 조회, 오래 대기한 콜 알림, 관리자 승인·현황·CSV 내보내기
-
-🔗 [사이트 바로가기](https://ambulance-server.vercel.app) · 💻 [GitHub](https://github.com/saehoon532/ambulance-server)
-
-> **Key takeaway:** 현장에서 일하며 느낀 불편을 보호자·이송단·관리자가 함께 쓰는 서비스로 옮긴 경험
 
 ## 📬 Contact
 
