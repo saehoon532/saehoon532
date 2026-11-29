@@ -1,8 +1,6 @@
 ## GitHub Contributions
 
-[![GitHub contribution calendar for the past year](https://contribkit.app/user/saehoon532.svg)](https://github.com/saehoon532#:~:text=contributions%20in%20the%20last%20year)
-
-[**139 contributions** · past year as of Nov 29, 2026](https://github.com/saehoon532#:~:text=contributions%20in%20the%20last%20year)
+[View the GitHub contribution calendar](https://github.com/saehoon532#js-contribution-activity-description)
 
 ## About me.
 
