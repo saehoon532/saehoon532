@@ -1,3 +1,7 @@
+## GitHub Contributions
+
+[**139 contributions** · past year as of Nov 29, 2026](https://github.com/saehoon532#:~:text=contributions%20in%20the%20last%20year)
+
 ## About me.
 
 - 응급구조사로 일을 하고 있습니다.<br>
