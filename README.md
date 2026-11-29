@@ -1,11 +1,11 @@
 ## Technology.
 
-- Running the roads. Refereeing the pitch. Coding everything in between.<br>
-  길 위에서 달리고, 그라운드에서 휘슬을 붑니다. 그 사이엔 코드를 짭니다.
-- Building the tools I use every day. Alerts, data, and shorts.<br>
-  매일 쓰는 도구를 직접 만듭니다. 알림, 데이터, 그리고 쇼츠까지.
-- Solving real problems with technology. For my team and my town.<br>
-  기술로 진짜 문제를 풉니다. 우리 팀과 우리 동네를 위해.
+- 러닝을 사랑합니다. 러닝은 제 삶입니다.<br>
+  I love running. Running is my life.
+- 그라운드 위에서 축구심판으로 휘슬을 붑니다.<br>
+  On the pitch, I blow the whistle as a football referee.
+- 응급구조사로 일을 하고 있습니다.<br>
+  I work as an emergency medical technician (EMT).
 
 ## 📬 Contact
 
