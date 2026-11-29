@@ -1,8 +1,8 @@
 ## Technology.
 
-- Building the products you use every day. Making my mark.
-- Solving real problems with technology. Yours and mine.
-- Coding obsessively. Building with joy.
+- Running the roads. Refereeing the pitch. Coding everything in between.
+- Building the tools I use every day. Alerts, data, and shorts.
+- Solving real problems with technology. For my team and my town.
 
 ## 📬 Contact
 
