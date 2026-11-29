@@ -1,4 +1,4 @@
-## Technology.
+## About me.
 
 - 러닝을 사랑합니다. 러닝은 제 삶입니다.<br>
   I love running. Running is my life.
