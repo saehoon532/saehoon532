@@ -67,6 +67,23 @@
 
 > **Key takeaway:** 정책 아이디어를 말로만 제안하지 않고, 누구나 눌러 볼 수 있는 화면으로 만든 경험
 
+---
+
+### 04. 축구심판 var avar — 축구 판정 영상 아카이브
+
+**Web Development · Football Refereeing | HTML · CSS · JavaScript · OpenAI Sites · Cloudflare D1 · R2**
+
+축구 심판이 실제 경기 영상을 다시 보고 판정에 대한 의견을 나눌 수 있도록 만든 사례 아카이브입니다.
+
+- **사례 탐색** 경기월별 보기, 제목의 경기일을 기준으로 최신순 정렬, 대회·판정 유형 필터와 키워드 검색
+- **영상 등록** 최대 3.0GB의 MP4·WebM 파일과 유튜브 링크를 등록하고, 영상 속 장면을 썸네일로 표시
+- **자료 관리** 사이트 소유자만 사례를 등록하고 제목·장면 설명·공식 영상 링크를 수정
+- **판정 토론** 영상 상세에서 경기 장면을 보며 판정에 대한 의견을 남길 수 있는 댓글 기능
+
+🔗 [사이트 바로가기](https://referee-review.workspace-237418.chatgpt.site/)
+
+> **Key takeaway** 실제 경기 영상의 정리부터 검색과 토론까지 한 사이트에서 이어지도록 구현한 경험
+
 ## 📬 Contact
 
 - ✉️ [42borntobecode@gmail.com](mailto:42borntobecode@gmail.com)
