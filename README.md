@@ -65,7 +65,7 @@
 
 ---
 
-### 04. 축구심판 VAR AVAR — 현역 심판이 운영하는 판정 사례 아카이브
+### 04. OhMyReferee — 현역 심판이 운영하는 판정 사례 아카이브
 
 **Referee Education · Web Service Operation | JavaScript · ChatGPT Sites · D1 · R2 · FFmpeg**
 
