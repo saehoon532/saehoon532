@@ -63,6 +63,25 @@
 
 > **Key takeaway:** 정책 아이디어를 말로만 제안하지 않고, 누구나 눌러 볼 수 있는 화면으로 만든 경험
 
+---
+
+### 04. 축구심판 VAR AVAR — 현역 심판이 운영하는 판정 사례 아카이브
+
+**Referee Education · Web Service Operation | JavaScript · ChatGPT Sites · D1 · R2 · FFmpeg**
+
+대한축구협회 공인 심판으로 그라운드에 서며, 실제 경기의 판정 장면을 모아 심판과 축구 팬이 영상과 규칙 근거를 함께 볼 수 있도록 직접 운영하는 사이트입니다.
+
+- 판정 사례: 경고·퇴장·오프사이드·핸드볼·페널티킥 등 국내외 경기 장면을 경기월·경기일 순으로 정리
+- 판정 근거: 장면마다 IFAB 경기규칙 조항을 영어 원문과 한국어로 함께 제시
+- 영상 제작: 중계 영상에서 필요한 구간만 받아 FFmpeg로 편집하고 롱폼·릴스로 제작
+- 판정 토론: 로그인 없이 닉네임과 비밀번호만으로 의견을 남기는 토론 댓글
+- 운영 원칙: 심판 개인을 평가하지 않고 상황 설명과 규칙 해석만 다룸
+- 채널 연계: 인스타그램 [@ohmyreferee](https://www.instagram.com/ohmyreferee) · 유튜브 [OhMyReferee](https://www.youtube.com/@OhMyReferee)에 같은 장면 공개
+
+🔗 [사이트 바로가기](https://referee-review.able-peach-5281.chatgpt.site/)
+
+> **Key takeaway:** 현장 심판의 눈으로 판정을 기록하고 나눠, 누구나 경기규칙을 함께 공부할 수 있는 공간을 만든 경험
+
 ## 📬 Contact
 
 - ✉️ [42borntobecode@gmail.com](mailto:42borntobecode@gmail.com)
