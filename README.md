@@ -78,7 +78,7 @@
 - 운영 원칙: 심판 개인을 평가하지 않고 상황 설명과 규칙 해석만 다룸
 - 채널 연계: 인스타그램 [@ohmyreferee](https://www.instagram.com/ohmyreferee) · 유튜브 [OhMyReferee](https://www.youtube.com/@OhMyReferee)에 같은 장면 공개
 
-🔗 [사이트 바로가기](https://referee-review.able-peach-5281.chatgpt.site/)
+🔗 [사이트 바로가기](https://ohmyreferee.com)
 
 > **Key takeaway:** 현장 심판의 눈으로 판정을 기록하고 나눠, 누구나 경기규칙을 함께 공부할 수 있는 공간을 만든 경험
 
